@@ -1052,12 +1052,17 @@ a {
     height: 155px;
   }
 }
-/* ===== BACKGROUND BATIK PILIHAN PERAONEPULE ===== */
+/* ===== BACKGROUND BATIK GRADASI PERAONEPULE ===== */
 
 .hero {
   background-color: #102b49 !important;
   background-image:
-    linear-gradient(rgba(5, 14, 28, 0.70), rgba(5, 14, 28, 0.70)),
+    linear-gradient(
+      to bottom,
+      rgba(5, 14, 28, 0.48) 0%,
+      rgba(5, 14, 28, 0.64) 52%,
+      rgba(5, 14, 28, 0.84) 100%
+    ),
     url("background-batik-peraonepule.jpg") !important;
   background-size: cover, 620px 620px !important;
   background-repeat: no-repeat, repeat !important;
@@ -1065,5 +1070,5 @@ a {
 }
 
 .hero-overlay {
-  background: rgba(10, 20, 35, 0.30) !important;
+  background: rgba(10, 20, 35, 0.18) !important;
 }

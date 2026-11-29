@@ -1057,7 +1057,7 @@ a {
 .hero {
   background-color: #102b49 !important;
   background-image:
-    linear-gradient(rgba(8, 25, 45, 0.34), rgba(8, 25, 45, 0.34)),
+    linear-gradient(rgba(5, 14, 28, 0.70), rgba(5, 14, 28, 0.70)),
     url("background-batik-peraonepule.jpg") !important;
   background-size: cover, 620px 620px !important;
   background-repeat: no-repeat, repeat !important;
@@ -1065,5 +1065,5 @@ a {
 }
 
 .hero-overlay {
-  background: rgba(10, 20, 35, 0.22) !important;
+  background: rgba(10, 20, 35, 0.30) !important;
 }

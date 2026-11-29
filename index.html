@@ -25,6 +25,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="berita.css">
   <link rel="stylesheet" href="pengumuman-bar.css">
+  <link rel="stylesheet" href="video-beranda.css">
 
   <style>
 
@@ -584,6 +585,31 @@ setInterval(updatePeraClock, 1000);
 
     </section>
 
+
+
+    <!-- VIDEO PENDEK PERAONEPULE -->
+    <section class="pera-video-section" id="video-peraone">
+      <div class="pera-video-container">
+        <div class="pera-video-heading">
+          <span>VIDEO PERAONEPULE</span>
+          <h2>Potret Kegiatan Kami</h2>
+          <p>Momen kebersamaan dan kegiatan pemuda Karang Taruna PERAONEPULE.</p>
+        </div>
+        <div class="pera-video-card">
+          <video id="peraShortVideo" controls playsinline preload="metadata" muted>
+            <source src="videos/peraonepule.mp4" type="video/mp4">
+            Browser Anda tidak mendukung pemutar video.
+          </video>
+          <div class="pera-video-actions">
+            <button type="button" id="peraSoundToggle" aria-label="Aktifkan suara" aria-pressed="false">
+              <span id="peraSoundIcon">🔇</span>
+              <span id="peraSoundText">Aktifkan suara</span>
+            </button>
+          </div>
+        </div>
+        <p class="pera-video-note">Video diputar tanpa suara terlebih dahulu. Tekan “Aktifkan suara” jika ingin mendengarkan audio.</p>
+      </div>
+    </section>
 
     <!-- =========================
          TENTANG KAMI
@@ -1592,6 +1618,7 @@ CEKLIS VERIFIKASI DI FORM DRIVE DILAKUKAN OLEH ADMIN SECARA MANUAL AGAR TERHINDA
 <script src="admin/config.js"></script>
 <script src="berita.js"></script>
 <script src="pengumuman-bar.js"></script>
+  <script src="video-beranda.js"></script>
   <script src="script.js"></script>
 
 

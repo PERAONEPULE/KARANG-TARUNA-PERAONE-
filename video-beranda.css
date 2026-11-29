@@ -1,0 +1,15 @@
+
+/* Video pendek portrait di halaman utama */
+.pera-video-section { padding: 72px 20px; background: linear-gradient(145deg, #101827, #17263b); color: #fff; }
+.pera-video-container { max-width: 1080px; margin: 0 auto; text-align: center; }
+.pera-video-heading { margin: 0 auto 28px; }
+.pera-video-heading > span { color: #e3bd69; letter-spacing: 2px; font-size: 12px; font-weight: 800; }
+.pera-video-heading h2 { color: #e3bd69; margin: 10px 0; font-size: clamp(25px, 4vw, 36px); }
+.pera-video-heading p { color: #d5dbe5; margin: 0; }
+.pera-video-card { width: min(100%, 340px); margin: 0 auto; padding: 10px; border: 1px solid rgba(227,189,105,.55); border-radius: 22px; background: #0a1423; box-shadow: 0 14px 40px rgba(0,0,0,.3); }
+.pera-video-card video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; background: #080d15; }
+.pera-video-actions { display: flex; justify-content: center; padding: 10px 4px 2px; }
+.pera-video-actions button { border: 1px solid rgba(227,189,105,.7); border-radius: 999px; padding: 10px 18px; color: #f8e7bd; background: #17263b; font: inherit; font-weight: 700; cursor: pointer; }
+.pera-video-actions button:hover { background: #263b55; }
+.pera-video-note { color: #bfc8d6; font-size: 13px; margin-top: 14px; }
+@media (max-width: 600px) { .pera-video-section { padding: 52px 16px; } .pera-video-card { width: min(100%, 300px); } }

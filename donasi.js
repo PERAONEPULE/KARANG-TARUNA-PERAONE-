@@ -29,7 +29,7 @@
       e.preventDefault();setMessage('');
       if(!dbReady())return setMessage('Koneksi Supabase belum tersedia. Silakan hubungi pengurus.','error');
       const amount=Number($('donationAmount').value),file=$('donationProof').files[0],anonymous=$('donorAnonymous').checked,name=$('donorName').value.trim();
-      if(!Number.isFinite(amount)||amount<1000)return setMessage('Nominal minimal Rp1.000.','error');
+      if(!Number.isFinite(amount)||amount<1)return setMessage('Nominal minimal Rp1.','error');
       if(!file)return setMessage('Pilih bukti pembayaran terlebih dahulu.','error');
       if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>5*1024*1024)return setMessage('Bukti harus JPG, PNG, atau WEBP dan maksimal 5 MB.','error');
       const button=$('submitDonation');button.disabled=true;button.textContent='Mengirim…';

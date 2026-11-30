@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="berita.css">
   <link rel="stylesheet" href="pengumuman-bar.css">
   <link rel="stylesheet" href="video-beranda.css">
+  <link rel="stylesheet" href="donasi.css">
 
   <style>
 
@@ -433,6 +434,10 @@
         </li>
 
         <li>
+          <a href="#donasi">Donasi</a>
+        </li>
+
+        <li>
           <a href="admin/">Login Pengurus</a>
         </li>
 
@@ -457,6 +462,47 @@
 
   <main>
 
+    <!-- DONASI PERAONEPULE: terpisah dari kas rutin -->
+    <section class="donation-section" id="donasi">
+      <div class="container">
+        <div class="donation-heading">
+          <span class="donation-eyebrow">GERAKAN KEBAIKAN</span>
+          <h2>Leaderboard Donasi PERAONE PULE</h2>
+          <p>Dukung kegiatan sosial dan program Karang Taruna. Peringkat hanya menampilkan donasi yang telah diverifikasi admin.</p>
+        </div>
+        <div class="donation-total-card">
+          <span>Total donasi terverifikasi</span>
+          <strong id="donationTotal">Memuat…</strong>
+          <small id="donationCount">Mengambil data donasi</small>
+        </div>
+        <div class="donation-leaderboard-wrap">
+          <h3>🏆 Donatur Teratas</h3>
+          <ol id="donationLeaderboard" class="donation-leaderboard"><li class="donation-empty">Memuat leaderboard…</li></ol>
+        </div>
+        <div class="donation-action-row">
+          <button type="button" class="donation-primary" id="openDonationForm">♡ Donasi Sekarang</button>
+        </div>
+        <div class="donation-form-card" id="donationFormCard" hidden>
+          <div class="donation-form-heading"><h3>Form Donasi</h3><button type="button" id="closeDonationForm" aria-label="Tutup">×</button></div>
+          <p class="donation-instruction">1. Pilih nominal donasi. 2. Scan QRIS donasi di bawah. 3. Unggah bukti pembayaran untuk diperiksa admin.</p>
+          <div class="donation-amounts">
+            <button type="button" data-amount="10000">Rp10.000</button>
+            <button type="button" data-amount="25000">Rp25.000</button>
+            <button type="button" data-amount="50000">Rp50.000</button>
+            <button type="button" data-amount="100000">Rp100.000</button>
+          </div>
+          <label class="donation-label">Nominal lainnya (Rp)<input id="donationAmount" type="number" min="1000" step="1000" placeholder="Minimal Rp1.000" required></label>
+          <div class="donation-qr-box"><img src="qris-donasi.jpg" alt="QRIS khusus donasi PERAONE PULE"><strong>QRIS KHUSUS DONASI</strong><span>Pastikan nama merchant sesuai sebelum membayar.</span></div>
+          <form id="donationSubmitForm">
+            <label class="donation-label">Nama donatur<input id="donorName" type="text" maxlength="80" placeholder="Nama (boleh dikosongkan jika anonim)"></label>
+            <label class="donation-anonymous"><input id="donorAnonymous" type="checkbox"> Tampilkan sebagai Donatur Anonim</label>
+            <label class="donation-label">Bukti pembayaran<input id="donationProof" type="file" accept="image/jpeg,image/png,image/webp" required><small>Format JPG, PNG, atau WEBP. Maksimal 5 MB.</small></label>
+            <button class="donation-primary" type="submit" id="submitDonation">Kirim Bukti Donasi</button>
+            <p id="donationFormMessage" class="donation-message" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
 
     <!-- =========================
          BERANDA
@@ -1616,6 +1662,7 @@ CEKLIS VERIFIKASI DI FORM DRIVE DILAKUKAN OLEH ADMIN SECARA MANUAL AGAR TERHINDA
        ========================= -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="admin/config.js"></script>
+<script src="donasi.js"></script>
 <script src="berita.js"></script>
 <script src="pengumuman-bar.js"></script>
   <script src="video-beranda.js"></script>

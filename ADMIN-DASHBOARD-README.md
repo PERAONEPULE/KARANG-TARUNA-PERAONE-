@@ -43,3 +43,15 @@ URL dashboard:
 ID anggota menggunakan format `PRP-001`, `PRP-002`, dan seterusnya. Kode otomatis diurutkan ulang A–Z setiap ada anggota baru atau perubahan nama. Pengurutan ini hanya berlaku pada `members`; tidak mengubah tabel pembayaran maupun transaksi kas.
 
 Catatan: kolom `member_uid` adalah identitas internal yang stabil untuk mengedit data. Admin tidak perlu mengisi atau mengubah ID apa pun.
+
+
+## 6. Fitur Donasi QRIS + Leaderboard
+1. Buka Supabase → SQL Editor, lalu jalankan seluruh isi `admin/donasi-setup.sql` satu kali.
+2. Pastikan fungsi `public.is_peraone_admin()` dari `admin/rls-dashboard.sql` sudah dibuat.
+3. File QRIS donasi tersimpan terpisah sebagai `qris-donasi.jpg`; `qris.png` untuk kas rutin tidak diubah.
+4. Upload/commit seluruh file hasil pembaruan ke GitHub agar Netlify deploy.
+5. Leaderboard tampil di Beranda tepat di bawah navigasi. Total dan peringkat hanya mengambil data berstatus `verified`.
+6. Admin/pengurus login ke `/admin/`, lalu buka tab **Verifikasi Donasi** untuk melihat bukti, memverifikasi, atau menolak pengajuan.
+7. Bukti pembayaran disimpan dalam bucket Storage private `donasi-bukti`; hanya admin/pengurus yang dapat membuat tautan sementara untuk melihat bukti.
+
+Catatan: QRIS ini berupa QRIS statis. Donatur harus memasukkan nominal yang sama dengan pembayaran. Website tidak dapat memastikan pembayaran masuk secara otomatis; admin memeriksa bukti sebelum menekan Verifikasi. Pastikan SQL berhasil dijalankan sebelum membuka fitur ini untuk publik.
